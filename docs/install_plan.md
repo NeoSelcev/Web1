@@ -1,5 +1,17 @@
 # Dell Wyse 3040 web1 Setup Guide
 
+## Current configuration — 2026-12-05
+
+> **Historical document — superseded for production operations.** No current production address for this legacy Web1 project is confirmed in the current system inventory. The independent WebTop homework VM is not a replacement for this project. The Dell Wyse setup below is historical; do not assume any example host address belongs to Web1 today.
+>
+> Current home LAN: `10.10.1.0/24`, gateway `10.10.1.1`. IoT LANs: `10.10.2.0/24`, `10.10.3.0/24`, `10.10.4.0/24`, behind TP-Link Deco with two white Technicolor TG789vac v2 IL and one black Technicolor DGA4122PTN2 IL. Previous Archer C20 and D-Link DSL-256 are no longer active. Main gateway is Technicolor FGA2233PTN. The exact replacement-unit mapping to IoT subnets 3 and 4 is not yet confirmed.
+>
+> Authoritative sources: [network topology](https://github.com/NeoSelcev/Network-Infrastructure/blob/main/docs/network-infrastructure.md) and [current systems](https://github.com/NeoSelcev/smart-home-servers/blob/main/CURRENT-SYSTEMS.md). Any addresses, commands, hardware, endpoints, roles and credentials references in the original text below are historical; the current configuration above takes precedence. The old 192.168.x.x home LAN ranges are obsolete.
+
+---
+
+## Archived original instructions (reference only)
+
 ---
 
 ## ⚠️ Manual Setup Steps (1-7)
