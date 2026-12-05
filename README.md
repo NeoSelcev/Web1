@@ -1,5 +1,8 @@
 # � web1 Projects Platform
 
+> **Current network reference — 2026-12-05.** The current inventory does not confirm a production address for legacy Web1. Do not confuse it with the independent WebTop homework VM. The main LAN is `10.10.1.0/24` with gateway `10.10.1.1`; IoT LANs are `10.10.2.0/24`, `10.10.3.0/24`, `10.10.4.0/24`. For current equipment and addressing, use [Network-Infrastructure](https://github.com/NeoSelcev/Network-Infrastructure/blob/main/docs/network-infrastructure.md) and [current server inventory](https://github.com/NeoSelcev/smart-home-servers/blob/main/CURRENT-SYSTEMS.md). The bundled router placement image and earlier deployment notes are historical; use the [central router placement plan](https://github.com/NeoSelcev/Network-Infrastructure/blob/main/images/Home%20plan%20-%20routers.jpg) together with the current topology. Do not use superseded local host addresses or SSH aliases in the text below as active configuration.
+
+
 Comprehensive web hosting platform running on dedicated hardware with automatic recovery, intelligent alerting, and remote management featuring advanced system diagnostics, centralized Telegram notifications, and intelligent failure detection.
 
 ## 🔐 Security & Access
